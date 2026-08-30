@@ -1,0 +1,15 @@
+# FarmFlow Mobility Intelligence - Vision Processing Requirements
+# Detection engine: NVIDIA LocateAnything-3B via NIM API (cloud)
+# No local model weights required.
+#
+# Install with:
+#   .venv\Scripts\python.exe -m pip install -r requirements_vision.txt
+
+# Core (required)
+Pillow>=10.0.0
+numpy>=1.24.0
+requests>=2.31.0
+
+# Video I/O + HUD display (required for live camera / video file input)
+# Without this the script runs in synthetic REST-push demo mode.
+opencv-python>=4.8.0

@@ -1,0 +1,26 @@
+# Environment Variables (Secrets & Local Credentials)
+.env
+.env.local
+.env.*
+!.env.example
+
+# Dependencies
+node_modules/
+.venv/
+__pycache__/
+
+# Build Outputs & Bundles
+dist/
+build/
+*.tsbuildinfo
+
+# Emergency Database WAL Files & Logs
+*.log
+emergency_wal.log*
+*.archive_*
+
+# OS & IDE Temporary Metadata
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
